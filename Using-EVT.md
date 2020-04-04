@@ -1,0 +1,1 @@
+If you are interested in **using** EVT 2 to prepare an edition right away, you should probably download the ready-to-use release package. See the *Installation and use* section first, then *Configuration*, to understand how EVT works and how you can use it to publish your editions.
