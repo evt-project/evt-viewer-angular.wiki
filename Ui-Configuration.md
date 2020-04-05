@@ -1,6 +1,6 @@
 Ui Configuration (`ui_config.json`) allows to set the configuration closely related to the UI, such as the default language, the default/available theme(s), etc. 
 
-* `localization: boolean;`, whether to have localization buttons to allow language change at runtime
+* `localization: boolean`, whether to have localization buttons to allow language change at runtime
 * `defaultLocalization: 'it' | 'en'`, the code of the default language to be used (for the moment only italian and english are available).
 * `availableLanguages: Language[]`
   * Each language should be defined as follows:
@@ -11,7 +11,7 @@ Ui Configuration (`ui_config.json`) allows to set the configuration closely rela
         enabled: boolean;
     }
     ```
-* `entitiesSelectItems: EntitiesSelectItemGroup[];`
+* `entitiesSelectItems: EntitiesSelectItemGroup[]`
   * Each item group should be defined as follows:
     ```
     {
