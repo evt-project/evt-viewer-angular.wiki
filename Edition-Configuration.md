@@ -36,5 +36,23 @@ Edition Configuration (`edition_config.json`) allows to set the configurations c
        enabled: boolean;
     }
     ```
-
+* `entitiesSelectItems: EntitiesSelectItemGroup[]`. Customize the list of available entities to be highlighted by adding a new element in this list: for each element you should define a tagName, which is the XML tag that identify the entity, a label that will be shown in the selector and a color that will be used to highlight the entity within the text. If you don’t need an entity that is already inserted in this list you can delete it or just use the property `disabled` set to `true` (suggested choice).
+  * Each item group should be defined as follows:
+    ```
+    {
+        label: string;
+        items: EntitiesSelectItem[];
+        disabled?: boolean;
+    }
+    ```
+  * And each item should be defined as follows:
+    ```
+    {
+        label: string;
+        value: string;
+        color?: string;
+        disabled?: boolean;
+    }
+    ```
+    the `value` will be used to identify the items to be selected, thus you should indicate the tag name and eventual attributes in the form `tagName[attribute='value']` (e.g. `"persName[type='episcopus']"`). Multiple values should be divided by a comma (e.g. `"placeName,geogName"`).
 [WIP]
