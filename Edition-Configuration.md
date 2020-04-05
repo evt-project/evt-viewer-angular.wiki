@@ -1,0 +1,1 @@
+Edition Configuration (`edition_config.json`) allows to set the configurations closely related to the digital edition, such as the title, the edition level(s), etc.
