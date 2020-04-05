@@ -2,4 +2,7 @@
 * [Using EVT](https://github.com/evt-project/evt-viewer-angular/wiki/Using-EVT)
   * [Installation & use](https://github.com/evt-project/evt-viewer-angular/wiki/Installation-and-use)
   * [Configuration](https://github.com/evt-project/evt-viewer-angular/wiki/Configuration)
+    * [Edition](https://github.com/evt-project/evt-viewer-angular/wiki/Edition-Configuration)
+    * [Files](https://github.com/evt-project/evt-viewer-angular/wiki/Files-Configuration)
+    * [UI](https://github.com/evt-project/evt-viewer-angular/wiki/UI-Configuration)
 * [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development)
