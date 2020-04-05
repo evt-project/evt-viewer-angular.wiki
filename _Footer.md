@@ -1,4 +1,2 @@
 ### Connect with us
-- evt.developers@gmail.com
-- http://evt.labcd.unipi.it/
-- https://github.com/evt-project
+User feedback is very much appreciated: please send all comments, suggestions, bug reports, etc. to evt.developers@gmail.com. See other detail of our project in our web site http://evt.labcd.unipi.it/.
