@@ -20,13 +20,13 @@ Ui Configuration (`ui_config.json`) allows to set the configuration closely rela
         disabled?: boolean;
     }
     ```
-    * And each item should be defined as follows:
-      ```
-      {
-          label: string;
-          value: string;
-          color?: string;
-          disabled?: boolean;
-      }
-      ```
-      the `value` will be used to identify the items to be selected, thus you should indicate the tag name and eventual attributes in the form `tagName[attribute='value']` (e.g. `"persName[type='episcopus']"`). Multiple values should be divided by a comma (e.g. `"placeName,geogName"`).
+  * And each item should be defined as follows:
+    ```
+    {
+        label: string;
+        value: string;
+        color?: string;
+        disabled?: boolean;
+    }
+    ```
+    the `value` will be used to identify the items to be selected, thus you should indicate the tag name and eventual attributes in the form `tagName[attribute='value']` (e.g. `"persName[type='episcopus']"`). Multiple values should be divided by a comma (e.g. `"placeName,geogName"`).
