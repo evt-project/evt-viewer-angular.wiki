@@ -12,3 +12,5 @@ Ui Configuration (`ui_config.json`) allows to set the configuration closely rela
         enabled: boolean;
     }
     ```
+
+[WIP]
