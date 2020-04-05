@@ -6,3 +6,4 @@
     * [Files](https://github.com/evt-project/evt-viewer-angular/wiki/Files-Configuration)
     * [UI](https://github.com/evt-project/evt-viewer-angular/wiki/UI-Configuration)
 * [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development)
+  * [Color theme](https://github.com/evt-project/evt-viewer-angular/wiki/Color-theme)
