@@ -1,0 +1,1 @@
+File Configuration (`file_config.json`) allows to set the path(s) to the file(s) of the digital edition.
