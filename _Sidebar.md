@@ -8,3 +8,4 @@
 * [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development)
   * [Localization](https://github.com/evt-project/evt-viewer-angular/wiki/Localization)
   * [Color theme](https://github.com/evt-project/evt-viewer-angular/wiki/Color-theme)
+  * [Main style](https://github.com/evt-project/evt-viewer-angular/wiki/Main-style)
