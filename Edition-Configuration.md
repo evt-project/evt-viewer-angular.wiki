@@ -4,6 +4,7 @@ Edition Configuration (`edition_config.json`) allows to set the configurations c
 * `title: string`. Choose a title for your edition. If you want to allow the translation of the title, use the proper key of the locale json file. If you leave it blank the title from `<titleStmt>` or, if this is empty, the default 'EVT Viewer' title will be shown.
 * `badge: string`
 * `editionHome: string`. If you specify an external web site there will be a link pointing to it.
+* `logoUrl: string`. You can add a custom logo that will appear before the edition title: just indicate the path to it; it can be a URL or a relative path: we suggest that you put it into `data` and point to it (f.i. `"logoUrl": "data/icons/myLogo.jpg"`). If you don't want a logo at all just put the empty string `"logoUrl": ""`.
 
 #### Edition levels
 * `availableEditionLevels: EditionLevel[]`. Select which edition levels you want to be available in your edition. You can deactivate a view mode both by deleting it and by setting to `true` the property `disabled` (the latter being the suggested method).
