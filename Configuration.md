@@ -8,7 +8,7 @@ To facilitate the configuration work, configuration options are divided into thr
 ### Technical details for development
 Configuration is defined as a `AppConfig` provider and is injected into the main app module. It is loaded during app initialization, so that it will be immediately available for every component. 
 The three groups are gathered (although they will be kept divided) in a single `EVTConfig` object.
-```
+```typescript
 interface EVTConfig {
     ui: UiConfig;
     edition: EditionConfig;
@@ -16,7 +16,7 @@ interface EVTConfig {
 }
 ```
 If you want to use a parameter from configuration in your component, you just need to import `AppConfig` and directly use its properties:
-```
+```typescript
 import { AppConfig } from '../app.config';
 @Component({
   selector: 'my-component',
