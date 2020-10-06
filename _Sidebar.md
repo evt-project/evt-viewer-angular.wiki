@@ -6,6 +6,7 @@
     * [Edition](https://github.com/evt-project/evt-viewer-angular/wiki/Edition-Configuration)
     * [UI](https://github.com/evt-project/evt-viewer-angular/wiki/UI-Configuration)
 * [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development)
+  * [Parsing](https://github.com/evt-project/evt-viewer-angular/wiki/Parsing)  
   * [Localization](https://github.com/evt-project/evt-viewer-angular/wiki/Localization)
   * [Color theme](https://github.com/evt-project/evt-viewer-angular/wiki/Color-theme)
   * [Main style](https://github.com/evt-project/evt-viewer-angular/wiki/Main-style)
