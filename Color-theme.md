@@ -10,7 +10,7 @@ To add a new theme just follow the steps below:
 * add an object at the end of the current list of themes, which has all the properties of an existing one (we recommend doing copy-paste to be sure not to lose anything);
 * change the color codes as desired;
 * add the new theme id to the list of available themes in the `ThemeService` (`themes.service.ts`):
-    ```
+    ```typescript
     {
         value: 'myThemeKey',
         label: 'My Theme Label'
@@ -22,11 +22,11 @@ To add a new theme just follow the steps below:
 ### Add new themed CSS rules
 To add new CSS rules so that colors are retrieved from the current theme (and change automatically when the theme changes at runtime), just follow the steps below:
 * import the file `_themes.scss` in the `*.scss` file of the component
-  ```
+  ```scss
 	@import "path/to/_theme.scss";
   ``` 
 * Embody every css rule to be themed in the following instruction:
-  ```
+  ```scss
 	h1 {
         @include themify($themes){
             color: themed('baseColorDark');
@@ -34,7 +34,7 @@ To add new CSS rules so that colors are retrieved from the current theme (and ch
     }
   ```
     Within this instruction, every css rule that uses a color and need to be linked to the current theme, must be defined as
-    ```
+    ```scss
 	    themed("colorKey");
     ```
     where `colorKey` is the key of the color within the object representing a theme defined in the file `_theme.scss`.
@@ -50,7 +50,7 @@ On each loop, it assigns these values to `$theme` and `$map` respectively.
 Then the `map-get()` function is used to get any theme variable from `$map` and output the correct property for each theme.
 The `&` refer to parent selectors and placing it after `[data-theme="#{$theme}"]` tells Sass to output any parent selectors after the theme name.
 To use this mixin, just be sure that the element for which you are defining the CSS rules is included in a `*[data-theme]="theme-name"` element and embody every CSS rule that needs to be themified within the mixin:
-```
+```scss
 btn-primary {
     @include themify($themes) {
         color: themed('baseColorDark');
