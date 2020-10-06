@@ -78,3 +78,41 @@ class ParagraphParser extends EmptyParser implements Parser<XMLElement> {
     }
 }
 ```
+
+# ContentViewerComponent
+This is a dynamic component that takes a `ParsedElement` as input and establishes which component to use for displaying this data based on the type indicated in the `type` property.
+
+This type is used to manage the component register, to be accessed for dynamic compilation, and also the type of data that the component in question receives as input:
+```typescript
+/* component-register.service.ts */
+const COMPONENT_MAP: Map<Type<any>> = {};
+
+export function register(dataType: Type<any>) {
+  return (cls: Type<any>) => {
+      COMPONENT_MAP[dataType.name] = cls;
+  };
+}
+
+@Injectable({
+  providedIn: 'root',
+})
+export class ComponentRegisterService {
+
+  getComponent(dataType: Type<any>) {
+    return COMPONENT_MAP[dataType.name];
+  }
+}
+
+/* paragraph.component.ts */
+
+@Component({
+  selector: 'evt-paragraph',
+  templateUrl: './paragraph.component.html',
+  styleUrls: ['./paragraph.component.scss'],
+})
+
+@register(Paragraph)
+export class ParagraphComponent {
+  @Input() data: Paragraph;
+}
+```
