@@ -1,4 +1,4 @@
-Editorial Conventions Configuration (editorial_conventions_config.json) allows to set configurate the style of publishing phenomena (e.g. addition, deletion, etc), in order to override the EVT default layouts.
+Editorial Conventions Configuration (editorial_conventions_config.json) allows to set configurate the style of publishing phenomena (e.g. addition, deletion, etc), in order to override the EVT default layouts. 
 
 For each particular phenomena you should choose an identifier that will help you to better orient yourself in the configuration file itself and define an element with very specific properties.
 ```js
@@ -35,7 +35,18 @@ None of these properties are mandatory, thus it is possible to define a single s
 
 If you do not indicate a specific layout for a specific edition level, the default EVT layouts will be used.
 
-Example.
+***
+Note that for the moment this configuration will only works with specific elements:
+- additions (`<add>`)
+- damages (`<damage>`)
+- deletions (`<deletions>`)
+- original part of text deemed incorrect (`<sic>`)
+- superfluous or redundant part of text (`<surplus>`)
+
+This list will grow as the development of publishing phenomena goes on. If you want to style an element that does not appear in this list you should use a custom CSS rules [See details here](https://github.com/evt-project/evt-viewer-angular/wiki/Style-customization).
+***
+
+### Example
 Let's say you want to change:
 - the style of `<add place="above">` so that in the diplomatic edition they will figure 10px above the baseline and in the interpretative edition it is shown between the characters `"\"` and `"/"` and has a yellow background.
 - the style of generic deletions `<del>` so that in the diplomatic edition they will be hidden in the interpretative edition.
