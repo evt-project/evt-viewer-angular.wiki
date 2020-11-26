@@ -5,6 +5,8 @@
     * [Files](https://github.com/evt-project/evt-viewer-angular/wiki/Files-Configuration)
     * [Edition](https://github.com/evt-project/evt-viewer-angular/wiki/Edition-Configuration)
     * [UI](https://github.com/evt-project/evt-viewer-angular/wiki/UI-Configuration)
+    * [Editorial Conventions Configuration](https://github.com/evt-project/evt-viewer-angular/wiki/Editorial-Conventions-Configuration)
+  * [Style customization](https://github.com/evt-project/evt-viewer-angular/wiki/Style-customization)
 * [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development)
   * [Parsing](https://github.com/evt-project/evt-viewer-angular/wiki/Parsing)  
   * [Localization](https://github.com/evt-project/evt-viewer-angular/wiki/Localization)
