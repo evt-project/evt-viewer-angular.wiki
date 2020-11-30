@@ -7,7 +7,7 @@
     * [UI](https://github.com/evt-project/evt-viewer-angular/wiki/UI-Configuration)
     * [Editorial Conventions Configuration](https://github.com/evt-project/evt-viewer-angular/wiki/Editorial-Conventions-Configuration)
   * [Style customization](https://github.com/evt-project/evt-viewer-angular/wiki/Style-customization)
-  * [Publish an EVT 2 edition on GitHub](https://github.com/evt-project/evt-viewer-angular/wiki/How-to-publish-an-EVT-2-edition-on-GitHub)
+  * [Publish an EVT 3 edition on GitHub](https://github.com/evt-project/evt-viewer-angular/wiki/How-to-publish-an-EVT-3-edition-on-GitHub)
 
 * [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development)
   * [Parsing](https://github.com/evt-project/evt-viewer-angular/wiki/Parsing)  
