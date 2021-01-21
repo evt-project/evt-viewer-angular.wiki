@@ -1,22 +1,39 @@
 Edition Configuration (`edition_config.json`) allows to set the configurations closely related to the digital edition, such as the title, the edition level(s), etc.
 
 #### Edition main information
-* `title: string`. Choose a title for your edition. If you want to allow the translation of the title, use the proper key of the locale json file. If you leave it blank the title from `<titleStmt>` or, if this is empty, the default 'EVT Viewer' title will be shown.
+* `editionTitle: string`. Choose a title for your edition. If you want to allow the translation of the title, use the proper key of the locale json file. If you leave it blank the title from `<titleStmt>` or, if this is empty, the default 'EVT Viewer' title will be shown.
 * `badge: string`
 * `editionHome: string`. If you specify an external web site there will be a link pointing to it.
-* `logoUrl: string`. You can add a custom logo that will appear before the edition title: just indicate the path to it; it can be a URL or a relative path: we suggest that you put it into `data` and point to it (f.i. `"logoUrl": "data/icons/myLogo.jpg"`). If you don't want a logo at all just put the empty string `"logoUrl": ""`.
 
 #### Edition levels
 * `availableEditionLevels: EditionLevel[]`. Select which edition levels you want to be available in your edition. You can deactivate a view mode both by deleting it and by setting to `true` the property `disabled` (the latter being the suggested method).
   * Each edition level should be indicated as follows:
     ```typescript
     {
-      id: diplomatic' | 'interpretative' | 'critical'; 
+      id: 'diplomatic' | 'interpretative' | 'critical'; 
       label: string;
       title?: string;
       disabled?: boolean;
     }
     ```
+* `defaultEdition: 'diplomatic' | 'interpretative' | 'critical'`. Select which edition level you want your edition to open on. Note that it must be an active edition level!
+
+#### View modes
+* `availableViewModes: ViewMode[]`. Select which view modes you want to be available in your edition. You can deactivate a view mode either by deleting it or by setting the property ​`disabled`​ to ​`true`​ (suggested method).
+  * Each view mode should be indicated as follows:
+    ```typescript
+    {
+      id: 'readingText' | 'imageText' | 'textText' | 'collation' | 'textSources' | 'textVersions';
+      icon: string;
+      iconSet?: 'evt' | 'far' | 'fas';
+      label: string;
+      disabled?: boolean;
+    }
+    ```
+* `defaultViewMode: 'readingText' | 'imageText' | 'textText' | 'collation' | 'textSources' | 'textVersions'`. Select which view mode you want to your edition to open on. Note that it must be an active mode!
+
+#### Global tools
+* `showLists: boolean`. Indicate whether button for lists (named entities, relations, events, etc.) should be available or not.
 
 #### Named entities
 * `namedEntitiesLists: Partial<NamedEntitiesLists>`. Customize the list of available named entities to be highlighted and to be shown among entities lists, by changing the default list label (to be shown when no `<head>` is defined for the list) and/or by deleting/deactivating one or more element in the list. EVT can work only with list of person (`<listPerson>`), list of places (`<listPlace>`), list of organizations (`<listOrg>`), list of events (`<listEvent>`) and list of relations (`<listRelation>`). If you need a new kind of named entity to be handled just notify the EVT Development Team.
@@ -56,5 +73,13 @@ Edition Configuration (`edition_config.json`) allows to set the configurations c
     }
     ```
     the `value` will be used to identify the items to be selected, thus you should indicate the tag name and eventual attributes in the form `tagName[attribute='value']` (e.g. `"persName[type='episcopus']"`). Multiple values should be divided by a comma (e.g. `"placeName,geogName"`).
+
+### Prose/Verses
+* `proseVersesToggler: boolean`. Indicate whether to activate or not the button to toggle text from prose flow to verses flow. 
+* `defaultTextFlow: 'prose' | 'verses'`. Indicate which flow you want to activate for the text as default.
+* `verseNumberPrinter: number`. Indicates the multiplier for the visualization of verses numbers.
+
+#### Critical edition
+* `notSignificantVariants: string[]`. Array of string that should be used to identify not significant variants: element(s) of attribute(s) you used to encode variants that are not significant and you do not want to appear in the main critical apparatus (f.i. ​<orig>​, ​<sic> or ​@type=orthographic​). Please divide values using commas.
 
 [ WIP ]
