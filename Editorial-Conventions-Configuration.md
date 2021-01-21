@@ -37,12 +37,12 @@ If you do not indicate a specific layout for a specific edition level, the defau
 
 ***
 Note that for the moment this configuration will only works with specific elements:
-- additions (`<add>`), 
-  - above (`<add place="above">` or `<add place="sup">`);
-  - below (`<add place="below">` or `<add place="under">` or `<add place="sub">`), 
-  - inline (`<add place="end">` or `<add place="inline">` or `<add place="inspace">`),  
-  - left (`<add place="left">`);
-  - right (`<add place="right">`);
+- additions (`<add>`)
+  - above (`<add place="above">` or `<add place="sup">`)
+  - below (`<add place="below">` or `<add place="under">` or `<add place="sub">`)
+  - inline (`<add place="end">` or `<add place="inline">` or `<add place="inspace">`)
+  - left (`<add place="left">`)
+  - right (`<add place="right">`)
 - damages (`<damage>`)
 - deletions (`<deletions>`)
 - original part of text deemed incorrect (`<sic type="crux">`)
