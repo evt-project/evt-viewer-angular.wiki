@@ -37,10 +37,15 @@ If you do not indicate a specific layout for a specific edition level, the defau
 
 ***
 Note that for the moment this configuration will only works with specific elements:
-- additions (`<add>`)
+- additions (`<add>`), 
+  - above (`<add place="above">` or `<add place="sup">`);
+  - below (`<add place="below">` or `<add place="under">` or `<add place="sub">`), 
+  - inline (`<add place="end">` or `<add place="inline">` or `<add place="inspace">`),  
+  - left (`<add place="left">`);
+  - right (`<add place="right">`);
 - damages (`<damage>`)
 - deletions (`<deletions>`)
-- original part of text deemed incorrect (`<sic>`)
+- original part of text deemed incorrect (`<sic type="crux">`)
 - superfluous or redundant part of text (`<surplus>`)
 
 This list will grow as the development of publishing phenomena goes on. If you want to style an element that does not appear in this list you should use a custom CSS rules [See details here](https://github.com/evt-project/evt-viewer-angular/wiki/Style-customization).
