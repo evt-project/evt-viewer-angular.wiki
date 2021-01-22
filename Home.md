@@ -14,3 +14,4 @@ Before the refactoring, EVT was composed of two main units: EVT Builder, for the
 ### Main features
 At the present moment, EVT is being moved from AngularJS to Angular 2+.
 For a complete list of features, please refer to the [AngularJS version] (https://github.com/evt-project/evt-viewer)
+In order to stay updated on the progress of current EVT3 developments, you can refer to the [`CHANGELOG.md`](https://github.com/evt-project/evt-viewer-angular/blob/develop/CHANGELOG.md) file on the develop branch. As soon as a first alpha version is published, the version in the master branch will correspond to the features integrated in the released package.
