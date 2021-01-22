@@ -1,1 +1,43 @@
-Work in progress... stay in touch!
+EVT 2 can be used to prepare an edition right away, immediately after downloading the release package on your hard drive: see the *​Installation and management of the edition data* section first, then *Configuration*​, to understand how EVT works and how you can use it to publish your editions. 
+
+If, on the other hand, you are interested in ​**developing** a specific functionality in EVT 2, or in modifying an existing one, we suggest that you clone the project as it is.​ The `​README.md` explains how to install and configure the development environment needed for this purpose. This step is only needed if you want to start working with EVT source code, so it is in no way necessary for basic users. (See [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development) section and subsections for further information on development guidelines.
+
+## Installation and management of the edition data
+Installation is quite simple, since it is not an actual installation: you just need to download the compressed archive from the release page (or the EVT home page), unzip it in a suitable location on your hard drive, and you are ready to use it with your edition files. Within the main folder there are only two folders which should be modified by the user:
+* `assets/config`​: here you’ll find four different configuration files which can be used to properly configurate EVT as needed (see [Configuration](https://github.com/evt-project/evt-viewer-angular/wiki/Configuration) section for further details;
+* `assets/data`​: here go all of your edition data, including the TEI-encoded documents, images, and other edition.
+
+Everything else should not be modified, unless you know what you are doing very well. It is in fact possible to modify the JavaScript parsers, but doing so directly in an EVT release is very difficult (since everything is minified and uglified for performances reasons) and is less efficient than doing it on the development version: since EVT is an open source tool you are welcome to fork it, change the existing parsers and/or add your own parsers and eventually open a Pull Request so that your changes will be integrated in the main version of EVT.
+n 
+Before moving to the configuration you should prepare the different edition components. As you will see during configuration, the paths to the resources are completely configurable, thus there is no obligation to follow a certain structure to organize your files; however we would like to suggest and recommend you a specific way to organize your file that will allow you to keep the different contents well separated from each other.
+
+In the `assets/data` folder you can create one folder for each type of data (images, text, etc.). For example:
+* `data/text` => put your textual data here, possibly further organized in subfolders such as `documents`, `schema`, `sources`, `witnesses`, etc.
+* `data/images` => put your images here, you will find some sub-folders (e.g. data/images/single​, ​data/images/hotspot etc.), create more if needed
+* `data/models` => put your 3D models here, again you will find ​multires and singleres​ subfolders
+* `data/viscoll` = > put all VisColl-related files here
+
+To have your edition parsed and loaded by EVT you have to point to it explicitly modifying the file_config.json file in the ​config directory and specifying the name of the main file: `"dataUrls": ["data/text/My_edition.xml"]`
+While this is the most important configuration option, since it tells EVT where to start with your edition, note that there are several other options available in that file, so that you can customize the layout and appearance of your edition (see (Configuration)[https://github.com/evt-project/evt-viewer-angular/wiki/Configuration] section). Also note that some configuration options may be necessary to make desired features available, for instance to add the required edition level, so make sure you read the following section and check the default configuration file.
+
+## Open your edition
+In order to locally access your edition (for test/study purposes, before publishing it on a web server) you need to enable local files access in your browser. In fact, browsers such as Chrome, Firefox (since v. 67), Safari, etc, have adopted a security-conscious policy that forbids loading local files (= documents available on the user’s computer drive) in the browser as a result of the execution of Javascript programs. The goal is to improve global security when browsing the Web, but the unpleasant collateral effect is that of preventing the loading of digital editions based on EVT, or similar software, from local folders. 
+Fortunately there are several workarounds that can be used to test EVT editions that are located on your hard drive:
+* option no. 1: close every window of Chrome and launch it from the command line with the `--allow-file-access-from-files` parameter​; then open the ​`index.html` file;
+  * Windows
+  ```
+  cd C:\Program Files (x86)\Google\Chrome\Application
+  chrome.exe --allow-file-access-from-files
+  ```
+  * Linux
+  ```
+  google-chrome --allow-file-access-from-files
+  ```
+  * MacOSX
+  ```
+  open -a "Google Chrome" --args --allow-file-access-from-files
+  ```
+* option no. 2: download and install Firefox ESR v. 60: this version predates the new security policy adopted in FF v. 67 and, furthermore, it can be installed in parallel with any other version of Firefox;
+* option no. 3: install an extension providing a local web server on Firefox or Chrome, f.i. there is ​[this one](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)​ available for Chrome.
+
+Note again that this problem, however, only affects local testing: after the edition has been uploaded on a server there are no problems in accessing it with any of the major browsers.
