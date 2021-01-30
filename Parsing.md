@@ -15,15 +15,25 @@ The content of each page is therefore represented as an array of object retrieve
 
 After parsing the structure, for each page identified, we then proceed to parse all the child nodes, by calling the `parse` method of the` GenericParserService`.
 
-Parsers are defined in a map that associates a parser with each supported `tagName`. This map is retrieved by the generic parsing function which chooses the right parser based on the node type and its `tagName`. If a tag does not match a specific parser, the `ElementParser`, which does not add any logic to the parsing results, is used.
+Parsers are defined in a map that associates a parser with each supported `tagName`. This map is retrieved by the generic parsing function which chooses the right parser based on the node type and its `tagName`. If a tag does not match a specific parser, the `ElementParser`, which does not add any logic to the parsing results, is used. Tags and parsers are divided by belonging TEI module.
 
 ```typescript
-type SupportedTagNames = 'lb' | 'note' | 'p';
+type AnalysisTags = 'w';
+type CoreTags = 'lb' | 'note' | 'p';
+type SupportedTagNames = AnalysisTags | CoreTags;
 
-const parseF: { [T in SupportedTagNames]: Parser<XMLElement> } = {
+const analysisParseF: { [T in AnalysisTags]: Parser<XMLElement> } = {
+    w: createParser(WordParser, parse),
+};
+
+const coreParseF: { [T in CoreTags]: Parser<XMLElement> } = {
     lb: createParser(LBParser, parse),
     note: createParser(NoteParser, parse),
     p: createParser(ParagraphParser, parse),
+}
+const parseF: { [T in SupportedTagNames]: Parser<XMLElement> } = {
+   ...analysisParseF,
+   ...coreParseF,
 }
 
 export function parse(xml: XMLElement): ParseResult<GenericElement> {
@@ -78,6 +88,23 @@ class ParagraphParser extends EmptyParser implements Parser<XMLElement> {
     }
 }
 ```
+# Add a new parser
+In order to add a new parser you need to follow some important steps:
+* Analyze the element you want to parse and define a data model that will represent it. 
+  * This data model should be defined as an interface that extends the `GenericElement`. 
+  * Try to more as more specific as possible and define elements with their own type and interface, but also stay focused on the ultimate goal of your contribution: if an element it is not strictly within the scope of your goal, you can define them as `Array<ParseResult<GenericElement>>` or `ParseResult<GenericElement>` and add a `TODO` comment that will remind future contributors to add specific type when that particular element will be handled.
+* Once you have the interface, you can implement the parser for that specific element.
+  * As indicated above, it should be defined as an extension of the `EmptyParser` and an implementation of `Parser<XMLElement>` and should return an element of the type you defined before.
+  * Since the interface you defined before is an extension of the `GenericElement` the element returned by the parsed should also have 
+    * a property `type` with the interface itself as value, 
+    * a property `attributes` containing a map of all the attributes of the node (check existing functions to see how to parse them without rewriting everything), 
+    * a property `content` containing all children properly parsed (check existing functions to see how to retrive this list without rewriting everything),
+    * possibly a property `class` containing the `tagName` of the node (check existing functions to see how to retrieve it without rewriting everything),
+    * possibly a property `path` containing the xpath of the node (check existing functions to see how to retrieve it without rewriting everything).
+* Lastly you have to add your parser to the parsers map:
+   * check which TEI module the element belongs to and add the tag name to the specific list and the parser in the specific map in `xml-parsers/index.ts`
+   * if there is no map for the TEI module your element belongs to, please implement it both as a list for tags and a map for parsers, and add it to the main parsers map, similarly to what has been done for other modules.
+
 
 # ContentViewerComponent
 This is a dynamic component that takes a `ParsedElement` as input and establishes which component to use for displaying this data based on the type indicated in the `type` property.
