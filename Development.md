@@ -35,5 +35,13 @@ Run `npm run ng generate component component-name -- --module=app.module` to gen
 ## Linting
 A very strict linting rule set has been configured for this app. Please run `npm run lint` and correct any indications before any commit.
 
-## Commit strategy
-[WIP]
+
+***
+
+
+Please read the following subsection before starting to contribuite to the code
+- [Contribute to the code](https://github.com/evt-project/evt-viewer-angular/wiki/Contribute-to-the-code)
+- [Parsing](https://github.com/evt-project/evt-viewer-angular/wiki/Parsing)
+- [Localization](https://github.com/evt-project/evt-viewer-angular/wiki/Localization)
+- [Color-theme](https://github.com/evt-project/evt-viewer-angular/wiki/Color-theme)
+- [Main-style](https://github.com/evt-project/evt-viewer-angular/wiki/Main-style)
