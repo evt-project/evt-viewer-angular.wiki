@@ -10,6 +10,7 @@
   * [Publish an EVT edition on GitHub](https://github.com/evt-project/evt-viewer-angular/wiki/How-to-publish-an-EVT-edition-on-GitHub)
 
 * [Development](https://github.com/evt-project/evt-viewer-angular/wiki/Development)
+  * [Contribute to the code](https://github.com/evt-project/evt-viewer-angular/wiki/Contribute-to-the-code)
   * [Parsing](https://github.com/evt-project/evt-viewer-angular/wiki/Parsing)  
   * [Localization](https://github.com/evt-project/evt-viewer-angular/wiki/Localization)
   * [Color theme](https://github.com/evt-project/evt-viewer-angular/wiki/Color-theme)
