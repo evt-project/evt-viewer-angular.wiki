@@ -1,0 +1,3 @@
+The xml included in this repository is just a pseudo critical edition and won't probably contain the use cases needed to complete the implementation of a new feature. During development, it is therefore advisable to modify this file with the use case needed, remembering **not to commit such changes**.
+
+In [Evt Sample Documents](https://github.com/evt-project/evt-sample-documents) repo you can find a collection of TEI documents that can be used as edition examples in EVT.
