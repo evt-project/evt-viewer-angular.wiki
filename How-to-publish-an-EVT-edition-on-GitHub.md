@@ -1,7 +1,7 @@
 ## Prerequisites
 * a GitHub account
 * the git command-line program on your computer. See this tutorial about how to install git on your computer: https://github.com/git-guides/install-git. 
-* a release version of EVT or a custom build of EVT development app.
+* a release version of EVT or a custom build of the EVT development app.
 
 ## Steps
 ### New repository creation
@@ -9,7 +9,7 @@
 * On the new repository screen, you need to give this repository a special name which will also be used to generate your website. Your website’s files will live in a repository named `username.github.io` (where “username” is your actual GitHub user name). You can also use a different name; in this case the final link to your GH Page will be slightly different (see below). 
 * Then you need to set up your repository.
 
-### Repository and GH Page Setup
+### Repository and GH Pages Setup
 If you already have a local version of your edition with EVT, you can follow the steps below: 
 * from the terminal navigate to the main folder of your edition (the one containing the `index.html`)
 * edit the `README.md` so that it describes your edition
@@ -21,7 +21,7 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/evt-project/evt-demo.github.io.git
 ```
-The reference to the repo will depend on the name you choose
+The reference to the repository will depend on the name you choose
 ```
 git push -u origin main
 ```
@@ -43,7 +43,7 @@ You can customize the message as you prefer
 git push
 ```
  
-Wait one minute at least to give GH the time to update its cache, then reload the GH Page of your project, and you will have your edition published on the web!
+Wait one minute at least to give GH the time to update its cache, then reload the GH Page of your project, and you will have your edition published on the Web!
 
 ### Update your EVT edition
 
