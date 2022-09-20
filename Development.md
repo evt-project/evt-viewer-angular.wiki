@@ -1,8 +1,8 @@
 ## Requirements
-For development, you will only need Node.js installed on your environment. And please use the appropriate TSLint plugin for your Editor (not mandatory).
+For development, you will only need Node.js installed on your environment. We also strongly suggest that you use the appropriate TSLint plugin for your Editor (not mandatory).
 
 ### Node
-To install Node, just follow the indication on http://nodejs.org/; it is really easy to install & now include [NPM](https://npmjs.org/).
+To install Node, just follow the indication on http://nodejs.org/; it is really easy to install and now it includes [NPM](https://npmjs.org/) installation.
 After the installation procedure, you should be able to run the following command to check if it was installed correctly (note that versions may differ):
 ```
 $ node --version
@@ -26,7 +26,7 @@ $ npm run start
 If nothing happens, then open your browser and navigate to `http://localhost:4205/`.
 The app will automatically reload if you change any of the source files.
 
-You can also choose the port where to run the application by running `npm run start -- --port=4202`(in this case you should then connec to to `http://localhost:4202/`).
+You can also choose the port where to run the application by running `npm run start -- --port=4202`(in this case you should then connect to `http://localhost:4202/`).
 
 ## Code scaffolding
 To generate new components, services, directive, etc you can use Angular CLI.
@@ -39,7 +39,7 @@ A very strict linting rule set has been configured for this app. Please run `npm
 ***
 
 
-Please read the following subsection before starting to contribuite to the code
+Please read the following subsection before starting to contribute to the code
 - [Contribute to the code](https://github.com/evt-project/evt-viewer-angular/wiki/Contribute-to-the-code)
 - [Parsing](https://github.com/evt-project/evt-viewer-angular/wiki/Parsing)
 - [Localization](https://github.com/evt-project/evt-viewer-angular/wiki/Localization)
