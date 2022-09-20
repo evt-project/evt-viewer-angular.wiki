@@ -1,2 +1,2 @@
 ### Connect with us
-User feedback is very much appreciated: please send all comments, suggestions, bug reports, etc. to evt.developers@gmail.com. See other detail of our project in our web site http://evt.labcd.unipi.it/.
+User feedback is very much appreciated: please send all comments, suggestions, bug reports, etc. to evt.developers@gmail.com. See other details of our project in our web site http://evt.labcd.unipi.it/.
