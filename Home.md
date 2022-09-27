@@ -13,5 +13,5 @@ Before the refactoring, EVT was composed of two main units: EVT Builder, for the
 
 ### Main features
 At the present moment, EVT is getting near to a first alpha release.
-For a complete list of features, please refer to the [AngularJS version] (https://github.com/evt-project/evt-viewer), but also keep in mind that several new features are envisioned for the first stable release (see [_There and back again: what to expect in the next EVT version_](http://amsacta.unibo.it/6848/).
+For a complete list of features, please refer to the [AngularJS version](https://github.com/evt-project/evt-viewer), but also keep in mind that several new features are envisioned for the first stable release (see [_There and back again: what to expect in the next EVT version_](http://amsacta.unibo.it/6848/).
 In order to stay updated on the progress of current EVT 3 developments, you can refer to the [`CHANGELOG.md`](https://github.com/evt-project/evt-viewer-angular/blob/develop/CHANGELOG.md) file on the develop branch. As soon as a first alpha version is published, the version in the master branch will correspond to the features integrated in the released package.
