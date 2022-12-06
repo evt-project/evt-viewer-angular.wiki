@@ -16,5 +16,6 @@ Ui Configuration (`ui_config.json`) allows to set the configuration closely rela
 * `initNavBarOpened: boolean`. If the navigation bar is active (see previous setting), sets its initial status: with `true` it will be shown when the edition is loaded, with `false` it will be hidden until the user decides to show it.
 * `thumbnailsButton: boolean`. Select if you want to activate (`true`) or not (`false`) the thumbnail button in the navigation bar.
 * `viscollButton: boolean`. Select if you want to activate (`true`) or not (`false`) the VisColl button in the navigation bar. (Note that VisColl functionality is still a work in progress)
+* `theme: 'neutral' | 'modern' | 'classic'`. Select the default color theme to be used when loading your edition.
 
 [WIP]
