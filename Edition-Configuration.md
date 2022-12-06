@@ -6,20 +6,20 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
 * `editionHome: string`. If you specify an external web site there will be a link pointing to it.
 
 #### Edition levels
-* `availableEditionLevels: EditionLevel[]`. Select which edition levels you want to be available in your edition. You can deactivate a view mode both by deleting it and by setting to `true` the property `disabled` (the latter being the suggested method).
+* `availableEditionLevels: EditionLevel[]`. Select which edition levels you want to be available in your edition. You can deactivate a view mode both by deleting it and by setting to `false` the property `enable` (the latter being the suggested method).
   * Each edition level should be indicated as follows:
     ```typescript
     {
       id: 'diplomatic' | 'interpretative' | 'critical'; 
       label: string;
       title?: string;
-      disabled?: boolean;
+      enable?: boolean;
     }
     ```
 * `defaultEdition: 'diplomatic' | 'interpretative' | 'critical'`. Select which edition level you want your edition to open on. Note that it must be an active edition level!
 
 #### View modes
-* `availableViewModes: ViewMode[]`. Select which view modes you want to be available in your edition. You can deactivate a view mode either by deleting it or by setting the property ​`disabled`​ to ​`true`​ (suggested method).
+* `availableViewModes: ViewMode[]`. Select which view modes you want to be available in your edition. You can deactivate a view mode either by deleting it or by setting the property ​`enable`​ to ​`false`​ (suggested method).
   * Each view mode should be indicated as follows:
     ```typescript
     {
@@ -27,7 +27,7 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
       icon: string;
       iconSet?: 'evt' | 'far' | 'fas';
       label: string;
-      disabled?: boolean;
+      enable?: boolean;
     }
     ```
 * `defaultViewMode: 'readingText' | 'imageText' | 'textText' | 'collation' | 'textSources' | 'textVersions'`. Select which view mode you want to your edition to open on. Note that it must be an active mode!
@@ -51,16 +51,16 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
     ```typescript
     {
        defaultLabel: string;
-       enabled: boolean;
+       enable: boolean;
     }
     ```
-* `entitiesSelectItems: EntitiesSelectItemGroup[]`. Customize the list of available entities to be highlighted by adding a new element to this list: for each element you should define a tagName, which is the XML tag that identify the entity, a label that will be shown in the selector and a color that will be used to highlight the entity within the text. If you don’t need an entity that is already inserted in this list you can delete it or just use the property `disabled` set to `true` (suggested choice).
+* `entitiesSelectItems: EntitiesSelectItemGroup[]`. Customize the list of available entities to be highlighted by adding a new element to this list: for each element you should define a tagName, which is the XML tag that identify the entity, a label that will be shown in the selector and a color that will be used to highlight the entity within the text. If you don’t need an entity that is already inserted in this list you can delete it or just use the property `enable` set to `false` (suggested choice).
   * Each item group should be defined as follows:
     ```typescript
     {
         label: string;
         items: EntitiesSelectItem[];
-        disabled?: boolean;
+        enable?: boolean;
     }
     ```
   * And each item should be defined as follows:
@@ -69,7 +69,7 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
         label: string;
         value: string;
         color?: string;
-        disabled?: boolean;
+        enable?: boolean;
     }
     ```
     the `value` will be used to identify the items to be selected, thus you should indicate the tag name and eventual attributes in the form `tagName[attribute='value']` (e.g. `"persName[type='episcopus']"`). Multiple values should be divided by a comma (e.g. `"placeName,geogName"`).
