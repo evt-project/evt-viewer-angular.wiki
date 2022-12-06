@@ -9,7 +9,7 @@ Ui Configuration (`ui_config.json`) allows to set the configuration closely rela
     {
         code: 'it' | 'en';
         label: string;
-        enabled: boolean;
+        enable: boolean;
     }
     ```
 * `enableNavBar: boolean`. Select if you want to activate (`true`) or not (`false`) the navigation bar at the bottom of the screen.
