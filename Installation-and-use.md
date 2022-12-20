@@ -44,4 +44,4 @@ Fortunately there are several workarounds that can be used to test EVT editions 
 
    **NB**: note that there may be problems with other web server stacks such as MAMP and XAMPP, again for loading of local EVT 3 instances. If that is the case, there is a simple fix: open `index.html` with an editor, at line 4 change from `<base href="/">` to `<base href="./">`. The alternative being to put everything in the server root instead of the `evt3_1.0.0-alpha` directory, but that wouldn't be convenient.
 
-Note again that this problem, however, only affects local testing: after the edition has been uploaded on a server there are no problems in accessing it with any of the major browsers.
+Note again that this problem **only affects local testing**: after the edition has been uploaded on a server there are no problems in accessing it with any of the major browsers.
