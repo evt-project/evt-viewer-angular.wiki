@@ -37,7 +37,9 @@ Fortunately there are several workarounds that can be used to test EVT editions 
   ```
   open -a "Google Chrome" --args --allow-file-access-from-files
   ```
+**NB**: this option doesn't seem to work anymore with EVT 3.
 * option no. 2: download and install Firefox ESR v. 60: this version predates the new security policy adopted in FF v. 67 and, furthermore, it can be installed in parallel with any other version of Firefox;
-* option no. 3: install an extension providing a local web server on Firefox or Chrome, f.i. there is ​[this one](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)​ available for Chrome.
+* option no. 3: install an extension providing a local web server on Firefox or Chrome, f.i. there is ​[this one](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)​ available for Chrome;
+* option no. 4: use http-server, a simple, zero-configuration command-line static HTTP server that can be downloaded from `npm` and `brew` registry (see https://github.com/http-party/http-server and note that you need NodeJs or Brew to be installed first).
 
 Note again that this problem, however, only affects local testing: after the edition has been uploaded on a server there are no problems in accessing it with any of the major browsers.
