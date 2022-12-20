@@ -42,4 +42,6 @@ Fortunately there are several workarounds that can be used to test EVT editions 
 * option no. 3: install an extension providing a local web server on Firefox or Chrome, f.i. there is ​[this one](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)​ available for Chrome;
 * option no. 4: use http-server, a simple, zero-configuration command-line static HTTP server that can be downloaded from `npm` and `brew` registry (see https://github.com/http-party/http-server and note that you need NodeJs or Brew to be installed first).
 
+   **NB**: note that there may be problems with other web server stacks such as MAMP and XAMPP, again for loading of local EVT 3 instances. If that is the case, there is a simple fix: open `index.html` with an editor, at line 4 change from `<base href="/">` to `<base href="./">`. The alternative being to put everything in the server root instead of the `evt3_1.0.0-alpha` directory, but that wouldn't be convenient.
+
 Note again that this problem, however, only affects local testing: after the edition has been uploaded on a server there are no problems in accessing it with any of the major browsers.
