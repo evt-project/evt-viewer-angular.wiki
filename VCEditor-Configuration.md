@@ -6,7 +6,7 @@ EVT 3 can use the output of a [VCEditor](https://viscoll.org/help/) project to v
 - Click on the VisColl button in the EVT 3 user interface to view the quire structure data within EVT 3.
 
 ***
-### Technical details for development
+### Technical details for development   
 
 **SCSS** 
 
