@@ -1,12 +1,12 @@
 * [Home](https://github.com/evt-project/evt-viewer-angular/wiki)
 * [Using EVT](https://github.com/evt-project/evt-viewer-angular/wiki/Using-EVT)
   * [Installation & use](https://github.com/evt-project/evt-viewer-angular/wiki/Installation-and-use)
-    * [VCEditor configuration](https://github.com/evt-project/evt-viewer-angular/wiki/VCEditor-Configuration)
   * [Configuration](https://github.com/evt-project/evt-viewer-angular/wiki/Configuration)
     * [Files](https://github.com/evt-project/evt-viewer-angular/wiki/Files-Configuration)
     * [Edition](https://github.com/evt-project/evt-viewer-angular/wiki/Edition-Configuration)
     * [UI](https://github.com/evt-project/evt-viewer-angular/wiki/UI-Configuration)
     * [Editorial Conventions Configuration](https://github.com/evt-project/evt-viewer-angular/wiki/Editorial-Conventions-Configuration)
+    * [VCEditor configuration](https://github.com/evt-project/evt-viewer-angular/wiki/VCEditor-Configuration)
   * [Style customization](https://github.com/evt-project/evt-viewer-angular/wiki/Style-customization)
   * [Publish an EVT edition on GitHub](https://github.com/evt-project/evt-viewer-angular/wiki/How-to-publish-an-EVT-edition-on-GitHub)
 
