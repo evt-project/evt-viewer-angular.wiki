@@ -21,8 +21,10 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
 ***
 * `defaultEdition: 'diplomatic' | 'interpretative' | 'critical'`. Select which edition level you want your edition to open on. Note that it must be an active edition level!
 
-#### View modes
+### View modes
 * `availableViewModes: ViewMode[]`. Select which view modes you want to be available in your edition. You can deactivate a view mode either by deleting it or by setting the property ​`enable`​ to ​`false`​ (suggested method).
+***
+#### Technical details for development
   * Each view mode should be indicated as follows:
     ```typescript
     {
@@ -33,6 +35,7 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
       enable?: boolean;
     }
     ```
+***
 * `defaultViewMode: 'readingText' | 'imageText' | 'textText' | 'collation' | 'textSources' | 'textVersions'`. Select which view mode you want to your edition to open on. Note that it must be an active mode!
 
 ### Global tools
@@ -81,7 +84,7 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
     }
     ```
     the `value` will be used to identify the items to be selected, thus you should indicate the tag name and eventual attributes in the form `tagName[attribute='value']` (e.g. `"persName[type='episcopus']"`). Multiple values should be divided by a comma (e.g. `"placeName,geogName"`).
-
+***
 ### Prose/Verses
 * `proseVersesToggler: boolean`. Indicate whether to activate or not the button to toggle text from prose flow to verses flow. 
 * `defaultTextFlow: 'prose' | 'verses'`. Indicate which flow you want to activate for the text as default.
