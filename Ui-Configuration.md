@@ -1,9 +1,11 @@
 Ui Configuration (`ui_config.json`) allows to set the configuration closely related to the UI, such as the default language, the default/available theme(s), etc. 
 
-#### Languages
+### Languages
 * `localization: boolean`. Decide whether to have localization buttons to allow language change at runtime.
 * `defaultLocalization: 'it' | 'en'`. Decide which language should be used as the default.
 * `availableLanguages: Language[]`. Customize the languages you want to set as available for the translation of the User Interface (just the UI!) by adding their codes in this list. At the moment we support just English ('en') and Italian ('it'). If you want to add the support for a new language, just add a new *new_language_code*.json inside the i18n directory and a *new_language_code*.png image inside the images folder.
+***
+#### Technical details for development
   * Each language in the configuration should be defined as follows:
     ```typescript
     {
@@ -12,13 +14,14 @@ Ui Configuration (`ui_config.json`) allows to set the configuration closely rela
         enable: boolean;
     }
     ```
+***
 * `enableNavBar: boolean`. Select if you want to activate (`true`) or not (`false`) the navigation bar at the bottom of the screen.
 * `initNavBarOpened: boolean`. If the navigation bar is active (see previous setting), sets its initial status: with `true` it will be shown when the edition is loaded, with `false` it will be hidden until the user decides to show it.
 * `thumbnailsButton: boolean`. Select if you want to activate (`true`) or not (`false`) the thumbnail button in the navigation bar.
 * `viscollButton: boolean`. Select if you want to activate (`true`) or not (`false`) the VisColl button in the navigation bar. (Note that VisColl functionality is still a work in progress)
 * `theme: 'neutral' | 'modern' | 'classic'`. Select the default color theme to be used when loading your edition.
 
-#### Custom bibliographic styles
+### Custom bibliographic styles
 Custom bibliographic styles are supported in EVT3. The properties described below affects the visualization of structured `<bibl>` and `<biblStruct>` encoded in the edition for the display in the "Bibliography" tab in the Project Info window. There a 3 default bibliographic styles: `chicago`, `apa` and `mla`. Users can create their custom styles by creating an entry in the `allowedBibliographicStyles` property.
 * `defaultBibliographicStyle: 'chicago' | 'apa' | 'mla' | ...`. Select the default bibliographic style (by the BibliographicStyle `id` property, see below) to be used when visualizing the bibliographic entries in the Project Info window.
 *  `allowedBibliographicStyles: { [key: string]: BibliographicStyles }`. Contains all the bibliographic styles that affects the visualization of bibliographic entries.
@@ -49,7 +52,7 @@ Each bibliographic style in the configuration should be structured as follows:
  }>;
 }
 ```
-##### BibliographicProperties values
+#### BibliographicProperties values
   - `author`. Display information about authors, specifically those marked with the `<author>` tag in the TEI/XML encoding.
   - `date`. Display the publishing date article, specifically those marked with the `<date>` tag in the TEI/XML encoding.
   - `title`. Display the title of the article, specifically those marked with the `<title>` tag in the TEI/XML encoding.
@@ -59,7 +62,7 @@ Each bibliographic style in the configuration should be structured as follows:
   - `publisher`. Display the publisher information of the bibliographic entry, specifically those marked with the `<publisher>` tag in the TEI/XML encoding.
   - `doi`. Display the DOI of the bibliographic entry, specifically those marked with the `<idno type="doi">` tag in the TEI/XML encoding.
 These values can be omitted to make space to a completely customized style (for example, one could insert only `author` and `title`).
-##### `properties` attributes
+#### `properties` attributes
 For fully flexibility and customization, this object allows the customization of certain visualization aspects of the aforementioned properties, such as the delimiter used between properties (e.g. using `;` rather than `,`). This styling is **completely optional**, and can be omitted completely as there are default values. The `properties` object can have the following properties:
   * `propsDelimiter: string`. Default value: `,`. Decide the delimiter that split two bibliographic properties.
   * `authorStyle`. Object that styles the `author` bibliographic property. It includes:
