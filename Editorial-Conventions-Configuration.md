@@ -11,6 +11,8 @@ For each particular phenomena you should choose an identifier that will help you
     },
 }
 ```
+***
+#### Technical details for development
 In particular, every configuration element should present the following properties:
 ```typescript
 interface CustomEditorialConvention {
@@ -51,7 +53,7 @@ Note that for the moment this configuration will only works with specific elemen
 This list will grow as the development of publishing phenomena goes on. If you want to style an element that does not appear in this list you should use a custom CSS rules [See details here](https://github.com/evt-project/evt-viewer-angular/wiki/Style-customization).
 ***
 
-### Example
+#### Example
 Let's say you want to change:
 - the style of `<add place="above">` so that in the diplomatic edition they will figure 10px above the baseline and in the interpretative edition it is shown between the characters `"\"` and `"/"` and has a yellow background.
 - the style of generic deletions `<del>` so that in the diplomatic edition they will be hidden in the interpretative edition.
