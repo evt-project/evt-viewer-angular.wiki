@@ -45,11 +45,21 @@ git push
  
 Wait one minute at least to give GH the time to update its cache, then reload the GH Page of your project, and you will have your edition published on the Web!
 
-### Update your EVT edition
+## Alternative method
+
+This is a simple alternative method, either using the git commands introduced above (`git add` for new files, `git commit` and `git push`) or a git front-end such as SmartGit or GitKraken. Step by step process:
+
+- first create an empty repository on GitHub, but always remember to add a `README` file so that it is not empty;
+- then pull the repository and create a local copy in a folder on your computer, you can either use  git commands or any front-end tool;
+- after which you can populate the repository folder (remember, empty except for the `README` file) with a tested and locally working EVT-based edition;
+- finally `add` `commit` and `push` everything using git or the front-end you use normally, then go to the GH Pages menu area to create the github.io edition as explained above.
+
+
+## Update your EVT edition
 
 To update the remote version, every time you perform a change to a file, just launch the three steps above (`git add`, `git commit` and `git push`) and the online version will be automatically updated. 
 
-### References
+## References
 * GitHub Pages - https://pages.github.com/
 * Getting Started with GitHub Pages - https://guides.github.com/features/pages/
 
