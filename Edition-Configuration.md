@@ -91,6 +91,6 @@ Edition Configuration (`edition_config.json`) allows to set the configuration op
 * `verseNumberPrinter: number`. Indicates the multiplier for the visualization of verses numbers.
 
 ### Critical edition
-* `notSignificantVariants: string[]`. Array of string that should be used to identify not significant variants: element(s) of attribute(s) you used to encode variants that are not significant and you do not want to appear in the main critical apparatus (f.i. ​<orig>​, ​<sic> or ​@type=orthographic​). Please divide values using commas.
+* `notSignificantVariants: string[]`. Array of string that should be used to identify not significant variants: element(s) of attribute(s) you used to encode variants that are not significant and you do not want to appear in the main critical apparatus (f.i. `​<orig>`​, ​`<sic>` or ​@type=orthographic​). Please divide values using commas.
 
 [ WIP ]
